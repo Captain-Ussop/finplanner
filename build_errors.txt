@@ -1,0 +1,18 @@
+
+> temp-app@0.1.0 build
+> next build
+
+  ▲ Next.js 14.2.35
+  - Environments: .env.local
+
+   Creating an optimized production build ...
+Failed to compile.
+
+src\app\(app)\dashboard\page.tsx
+You cannot have two parallel pages that resolve to the same path. Please check /(app)/dashboard/page and /dashboard/page. Refer to the route group docs for more information: https://nextjs.org/docs/app/building-your-application/routing/route-groups
+
+src\app\dashboard\page.tsx
+You cannot have two parallel pages that resolve to the same path. Please check /(app)/dashboard/page and /dashboard/page. Refer to the route group docs for more information: https://nextjs.org/docs/app/building-your-application/routing/route-groups
+
+
+> Build failed because of webpack errors
